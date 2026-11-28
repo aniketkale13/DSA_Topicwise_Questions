@@ -1,0 +1,16 @@
+# Problem: Given an amount and coin denominations, find the minimum number of coins required using standard denominations.
+
+coins = [1, 2, 5, 10, 20, 50]
+total = 43
+
+coins.sort(reverse = True)
+
+count = 0 
+
+for coin in coins:
+    while total >= coin:
+        total -= coin 
+        count += 1 
+        print(coin)
+        
+print('Minimum_coin: ', count)
